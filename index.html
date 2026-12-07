@@ -24,7 +24,7 @@ html{scroll-behavior:auto!important}body.night{height:385svh;margin:0;background
 #introbar{display:flex;align-items:center;gap:22px;padding:0 var(--gutter);height:clamp(66px,10vh,96px);border-bottom:1px solid #ffffff3b;position:relative;z-index:10;flex:none}#introbar [data-logo]{margin-right:auto;display:block}#introbar [data-logo]{opacity:1!important;visibility:visible!important;display:block!important;width:auto!important;overflow:visible!important}#introbar img{display:block!important;opacity:1!important;width:158px;filter:invert(1) hue-rotate(180deg)}#introbar .menu,#introbar .cta{font:500 12px M,monospace;letter-spacing:.05em;text-transform:uppercase;color:inherit;white-space:nowrap;cursor:pointer}#introbar .cta{background:#fa001e;color:white;padding:15px 19px}#introbar .menu{background:none;border:1px solid;padding:14px 18px}#introbar nav{position:absolute;left:calc(3vw + 180px);right:calc(3vw + 490px);visibility:hidden!important;pointer-events:none}#introbar .tel{white-space:nowrap}@media(max-width:1100px){#introbar nav{left:20%;right:20%}}@media(max-width:800px){#introbar{gap:9px}#introbar img{width:106px}#introbar .tel,#introbar .cta{display:none}#introbar nav{left:3%;right:3%}}body.night{height:100svh}body.night main{position:relative;height:100svh;min-height:0}
 #stations{visibility:visible}.tag{position:absolute;color:#f4f5f8;width:max-content;max-width:26vw}.tag b{font:clamp(48px,5vw,100px)/1 S;text-transform:uppercase;display:block}.tag small{font:clamp(16px,1.28vw,25px)/1.34 O;display:block;margin-top:10px;color:#e0e2e6;max-width:23vw}.tag i{font:14px M;color:#ff3c50;vertical-align:top;display:inline-block;margin:6px 12px 0 0}.tag.right{text-align:right}.final main h1,.final main p{visibility:hidden}
 @media(max-width:840px){.tag{max-width:78vw}.tag b{font-size:11vw}.tag small{font-size:3.8vw;max-width:65vw;margin-top:6px}.tag i{font-size:11px;margin:4px 7px 0 0}}
-body.night{height:520svh}body.night main{position:sticky;top:0;background:#121315 radial-gradient(circle,#ffffff38 .8px,transparent 1px) 25px 25px/50px 50px}#stations .tag{pointer-events:auto;text-decoration:none}#stations .spot{transform:translate(-50%,-50%);position:absolute;pointer-events:auto}.map{overflow:visible}.tag:focus-visible{outline:1px solid white}@media(max-height:509px){.tag b{font-size:26px}.tag small{font-size:12px;margin-top:3px;max-width:60vw}.tag{max-width:80vw}body.night main h1{font-size:7vw;margin-top:10px}body.night main p{margin-top:4px;font-size:12px}#introbar{height:54px}}body.night{height:530svh}body.night main{transition:background-color .4s,color .35s}
+body.night{height:520svh}body.night main{position:sticky;top:0;background:#121315 radial-gradient(circle,#ffffff38 .8px,transparent 1px) 25px 25px/50px 50px}#stations .tag{pointer-events:auto;text-decoration:none}#stations .spot{transform:translate(-50%,-50%);position:absolute;pointer-events:auto}.map{overflow:visible}.tag:focus-visible{outline:1px solid white}@media(max-height:509px){.tag b{font-size:26px}.tag small{font-size:12px;margin-top:3px;max-width:60vw}.tag{max-width:80vw}body.night main h1{font-size:7vw;margin-top:10px}body.night main p{margin-top:4px;font-size:12px}#introbar{height:54px}}body.night{height:590svh}body.night main{transition:background-color .4s,color .35s}
 #theme{padding:0;width:42px;height:42px;flex:none;border:1px solid #8888;color:inherit;background:none;cursor:pointer;display:grid;place-items:center}
 #theme i{width:17px;height:17px;border:1.4px solid;border-radius:50%;background:linear-gradient(90deg,currentColor 50%,transparent 50%)}
 body.paper main{background-color:#eceef1;background-image:radial-gradient(circle,#1113 .8px,transparent 1px);color:#121315}
@@ -121,7 +121,7 @@ html body #site #back#back:hover,html body #site #back#back:focus-visible{backgr
 @media(max-width:1000px){html body #site #back#back{left:6px}}
 @media(max-width:768px){html body #site #back#back{left:4px;top:14px;height:40px}}
 </style></noscript><script>const $=s=>document.querySelector(s),idx=+location.hash.slice(1),W=innerWidth,H=innerHeight,mob=W<=840;
-const pts=[[4.22,11.64],[17,17.25],[13.65,22.99],[19.55,30.03],[16.98,3.6]],names=['Направления','Кейсы','Как работаем','Отзывы','Контакты'],desc=['От продвижения до разработки и аналитики','С 40 до 200 обращений в месяц для юридической компании','Пять этапов от диагностики до масштабирования','«Первый подрядчик, у которого отчёт сходится с нашей CRM»','Обсудить задачу с командой'];
+const pts=[[4.22,11.64],[17,17.25],[19.55,30.03],[30.34,15.96],[16.98,3.6]],names=['Направления','Кейсы','Как работаем','Отзывы','Контакты'],desc=['От продвижения до разработки и аналитики','С 40 до 200 обращений в месяц для юридической компании','Пять этапов от диагностики до масштабирования','«Первый подрядчик, у которого отчёт сходится с нашей CRM»','Обсудить задачу с командой'];
 const cv=$('#cloud'),gl=cv.getContext('webgl2',{alpha:true,antialias:false,powerPreference:'low-power'}),base='https://pv-develop.github.io/prostor-2026-codex/',ids=['directions','cases','process','reviews','contacts'];
 const menu=$('[data-menu]'),dialog=$('dialog');
 function syncNav(){const wide=matchMedia('(min-width:769px)').matches;menu.querySelectorAll('details[data-mgrp]').forEach(d=>{d.open=wide;let h=d.querySelector('summary');h.tabIndex=wide?-1:0;h.setAttribute('aria-disabled',String(wide));h.onclick=wide?e=>e.preventDefault():null})}
@@ -194,9 +194,9 @@ let tag=document.createElement('a');tag.className='tag';$('#stations').append(ta
 let spots=pts.map((p,i)=>{let a=document.createElement('a');a.className='spot';a.href=base+'#'+ids[i];a.ariaLabel=names[i];$('#stations').append(a);return a});
 $('.map').setAttribute('viewBox','0 0 '+W+' '+H);$('.map').innerHTML='<path stroke="#eef1fa99" fill="none"/>';
 let T=$('main p').getBoundingClientRect().bottom+8,B=H-T;
-let configs=mob?[[.22,.47,1.48,.11,.27,0,0],[.26,.32,3.2,.07,.78,0,.2],[.64,.54,2.55,.08,.18,1,.8],[.35,.40,2.34,.92,.76,0,.1],[.46,.80,2.12,.91,.55,1,.5],[.41,.24,1.63,.92,.66,0,.8]]:[[.29,.38,1.1,.049,.77,0,0],[.41,.435,2.23,.063,.79,0,.52],[.46,.58,1.83,.675,.21,0,.38],[.57,.46,1.56,.12,.19,0,.13],[.55,.82,1.16,.50,.31,0,.21],[.39,.21,1.03,.47,.65,0,.19]];
+let configs=mob?[[.22,.47,1.48,.11,.27,0,0],[.26,.32,3.2,.07,.78,0,.2],[.64,.54,2.55,.08,.18,1,.8],[.35,.40,2.34,.92,.76,0,.1],[.46,.80,2.12,.91,.55,1,.5],[.41,.24,1.63,.92,.66,0,.8]]:[[.29,.38,1.1,.049,.77,0,0],[.41,.435,2.23,.063,.79,0,.52],[.46,.58,1.83,.675,.21,0,.38],[.55,.78,1.21,.48,.27,0,.13],[.65,.52,1.13,.23,.43,0,.21],[.39,.21,1.03,.47,.65,0,.19]];
 configs.push([.5,.5,1,0,0,0,0]);
-const shots=configs.map(([x,y,s],i)=>[...(pts[Math.max(0,i-1)]||[17,17]),x*W,i===6?H*.54:T+y*B,i===6?Math.min(W*.81,H*.73)/28:i===0?(mob?W*2.78/28:W*1.69/28):W*s/28,[.27,.55,.19,-.42,-.14,-.09,0][i],[.34,.21,.51,.26,-.49,.51,0][i]]);
+const shots=configs.map(([x,y,s],i)=>[...(pts[Math.max(0,i-1)]||[17,17]),x*W,i===6?H*.54:T+y*B,i===6?Math.min(W*.81,H*.73)/28:i===0?(mob?W*2.78/28:W*1.69/28):W*s/28,[.27,.55,.19,-.12,-.39,-.09,0][i],[.34,.21,.51,-.42,.08,.51,0][i]]);
 const grid=document.createElement('canvas'),unit=5;grid.width=Math.ceil(W/unit);grid.height=Math.ceil(H/unit);
 let ctx=grid.getContext('2d',{willReadFrequently:true}),xy=new Float32Array(buf.length/2);
 function projectMesh([u,v,X,Y,S,az,el]){
@@ -232,10 +232,19 @@ if(compact&&W>520)for(let n=0;n<6;n++)shots[n][4]*=H<510?.57:.78;
 shots[6][5]=.245;shots[6][6]=.21;shots[6][4]*=.94;
 let current=-1,label,ex,ey;
 function draw(t){
-t=Math.min(5,t);let k=Math.min(4,Math.floor(t)),f=t-k,q=f*f*(3-2*f),j=t>=4.23?5:Math.round(t),i=Math.max(0,j-1);
+t=Math.min(5,t);let k=Math.min(4,Math.floor(t)),f=t-k,q=f*f*(3-2*f),j=Math.round(t),i=Math.max(0,j-1);
 let [u,v,X,Y,S,az,el]=shots[k].map((x,n)=>x+(shots[k+1][n]-x)*q);
-if(k===2){u+=.45*Math.sin(q*Math.PI);v+=.30*Math.sin(q*Math.PI)}
-if(k===4){if(!compact){X-=W*.175*Math.sin(Math.PI*q);Y-=B*.135*Math.sin(Math.PI*q)}let a=1.37635-q*2.947146;u=16.98+13.42*Math.cos(a);v=16.98+13.42*Math.sin(a);u+=(19.55-16.98-13.42*Math.cos(1.37635))*(1-q);v+=(30.03-16.98-13.42*Math.sin(1.37635))*(1-q)+.04*q}
+if(k===2){
+let r=q*15.96;
+const arc=h=>{let a=.221+h/11.12;return [6.12+11.14*Math.cos(a)+(17-6.12-11.14*Math.cos(.221))*(1-h/6.72),14.81+11.14*Math.sin(a)+(17.25-14.81-11.14*Math.sin(.221))*(1-h/6.72)]};
+const ray=h=>{let w=(h-6.72)/9.24;return [13.68+5.87*w,23+7.03*w]};
+if(r<6.07)[u,v]=arc(r);else if(r>7.37)[u,v]=ray(r);else{let w=(r-6.07)/1.30;[u,v]=arc(6.07).map((a,i)=>a*(1-w)**2+2*w*(1-w)*[13.68,23][i]+ray(7.37)[i]*w*w)}
+}
+if(k>=3){
+let a0=k===3?1.37635:-.0777,a1=k===3?-.0777:-Math.PI/2,a=a0+(a1-a0)*q;
+u+=13.42*(Math.cos(a)-(1-q)*Math.cos(a0)-q*Math.cos(a1));
+v+=13.42*(Math.sin(a)-(1-q)*Math.sin(a0)-q*Math.sin(a1));
+}
 let swing=Math.sin(q*Math.PI)**2*(H<510?0:mob?.45:1);
 az+=swing*[0,.06,-.07,-.13,.1,0][k];el+=swing*[0,0,.08,-.13,0,0][k];
 let focal=Math.max(W,H)*2.05,dist=focal/S,ca=Math.cos(az),sa=Math.sin(az),ce=Math.cos(el),se=Math.sin(el);
@@ -247,7 +256,7 @@ tag.style.left=Math.max(14,Math.min(W-tag.offsetWidth-14,l*W-(right?tag.offsetWi
 let sx=shots[j][2],sy=shots[j][3];ex=Math.max(label.left+5,Math.min(label.right-5,sx+(label.left+label.width*.5>sx?1:-1)*W*.14));ey=label.top>sy?label.top-12:label.bottom+12;
 }
 let opacity=Math.max(0,Math.min(1,(.44-Math.abs(j-t))*5));
-if(j===5){opacity=Math.max(0,Math.min(1,(t-(H<510?4.38:4.26))*6))}if(j===4){opacity=Math.max(0,Math.min(1,(.23-Math.abs(j-t))*9))}if(!mob&&H>=510&&j<6&&opacity>0){projectMesh([u,v,X,Y,S,az,el]);let m=mob?6:10;for(let a=0;a<=3;a++){let gap=m+a*4;if(!clearBox(label.left-gap,label.top-gap,label.right+gap,label.bottom+gap)){opacity*=Math.min(1,a);break}}}tag.style.opacity=opacity;tag.inert=opacity<.2;
+if(!mob&&H>=510&&j<6&&opacity>0){projectMesh([u,v,X,Y,S,az,el]);let m=mob?6:10;for(let a=0;a<=3;a++){let gap=m+a*4;if(!clearBox(label.left-gap,label.top-gap,label.right+gap,label.bottom+gap)){opacity*=Math.min(1,a);break}}}tag.style.opacity=opacity;tag.inert=opacity<.2;
 $('h1').style.opacity=$('main p').style.opacity=1-end;
 gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
 gl.uniform4f(loc.eye,u,v,0,dist);gl.uniform4f(loc.cam,ca,sa,ce,se);gl.uniform4f(loc.screen,X,Y,focal,D);
@@ -260,10 +269,9 @@ let reveal=Math.max(0,(end-.45)/.55);reveal=reveal*reveal*(3-2*reveal);limit=lim
 gl.uniform1f(loc.day,day?1:0);gl.uniform1f(loc.tagFade,limit);gl.uniform4f(loc.box,mx,my,heat,Math.sqrt(265/N)*1.81);
 gl.drawArrays(gl.POINTS,0,N);
 spots.forEach((a,n)=>{let x=pts[n][0]-u,y=pts[n][1]-v,z=sa*x,scale=focal/(dist+se*y+ce*z),xx=X+ca*x*scale,yy=Y+(ce*y-se*z)*scale;
-if(k===4&&n===3){xx=X;yy=Y}
-let show=k===4?(n===3?1:0):n===i?Math.max(0,Math.min(1,(.44-Math.abs(j-t))*5)):0;
-if(k===4&&n===4){xx=X;yy=Y;show=t>=4.23?1:0}
-if(k===4&&n===3&&t>=4.23)show=0;a.style.opacity=show;a.inert=show<.25;a.style.left=xx+'px';a.style.top=yy+'px';
+if(k>=2&&n===i){xx=X;yy=Y}
+let show=n===i?(k>=2?1:Math.max(0,Math.min(1,(.44-Math.abs(j-t))*5))):0;
+a.style.opacity=show;a.inert=show<.25;a.style.left=xx+'px';a.style.top=yy+'px';
 if(n===i&&j<6){$('.map path').setAttribute('d','M'+xx+' '+yy+'L'+(xx+Math.sign(ex-xx)*Math.min(Math.abs(ex-xx)*.8,Math.abs(ey-yy)))+' '+ey+'H'+ex)}});
 $('.map').style.opacity=j===6?0:opacity;window.count=N;
 }
@@ -273,13 +281,14 @@ function wake(){if(!raf&&mode==='map')raf=requestAnimationFrame(tick)}
 function tick(now){raf=0;if(mode!=='map')return;
 let delta=now-prev,dt=Math.min(.045,(delta||16)/1000);prev=now;
 if(delta>26&&delta<140){if(++lag>9){N=Math.max(mob?24000:54000,Math.floor(N*.8));lag=0}}else lag=Math.max(0,lag-1);
-let w=10,dx=pos-target,e=Math.exp(-dt*w),a=vel+w*dx;
+let w=8.5,dx=pos-target,e=Math.exp(-dt*w),a=vel+w*dx;
 let next=target+(dx+a*dt)*e;vel=(vel-w*a*dt)*e;
-pos=reduce?Math.round(target):Math.max(0,Math.min(6,pos+Math.max(-dt*(pos>=4?1.55:1.12),Math.min(dt*(pos>=4?1.55:1.12),next-pos))));
+pos=reduce?Math.round(target):Math.max(0,Math.min(6,pos+Math.max(-dt*(pos>=3?.69:.89),Math.min(dt*(pos>=3?.69:.89),next-pos))));
 if(Math.abs(pos-target)<.0007&&Math.abs(vel)<.01){pos=target;vel=0}
 heat+=(hover-heat)*(1-Math.exp(-dt*9));if(Math.abs(heat-hover)<.004)heat=hover;
 draw(pos);if(!reduce&&(pos!==target||heat!==hover))wake()}
-function routeAt(f){return f<.87?4*f/.87:4+(f-.87)/.13}
+const stops=[0,.13,.35,.57,.78,1];
+function routeAt(f){let k=0;while(k<4&&f>stops[k+1])k++;return k+(f-stops[k])/(stops[k+1]-stops[k])}
 function scroll(){if(mode!=='map')return;target=Math.min(5,Math.max(0,routeAt(scrollY/max())));wake()}
 function hot(n,on){spots[n]?.classList.toggle('hot',on);tag.classList.toggle('hot',on);$('.map path').style.strokeWidth=on?'2':'1'}
 for(let el of [tag,...spots])for(let ev of ['pointerenter','focus','pointerleave','blur'])el.addEventListener(ev,()=>hot(el===tag?Math.max(0,current-1):spots.indexOf(el),ev==='focus'||ev==='pointerenter'));
@@ -335,7 +344,7 @@ addEventListener('touchend',e=>{if(sy-e.changedTouches[0].clientY>35)advance()},
 addEventListener('wheel',e=>{if(e.deltaY>1)advance()},{passive:true});
 addEventListener('keydown',e=>{if(['PageDown','ArrowDown',' '].includes(e.key)&&e.target===document.body)advance()});
 addEventListener('resize',()=>{if(innerWidth!==W||Math.abs(innerHeight-H)>150)location.reload()});
-let first=Math.min(5,Number(location.hash.slice(1)));if(first>=1&&first<=5){pos=target=first;scrollTo(0,(first===5?1:first*.87/4)*max())}
+let first=Math.min(5,Number(location.hash.slice(1)));if(first>=1&&first<=5){pos=target=first;scrollTo(0,stops[first]*max())}
 draw(pos);window.test={draw,gl,buf,shots,get pos(){return pos},get mode(){return mode}};scroll();
 let direct=ids.indexOf(location.hash.slice(1));if(direct>=0)enter(direct)
 }
